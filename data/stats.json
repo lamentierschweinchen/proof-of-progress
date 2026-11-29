@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-28T05:10:02Z",
+  "generated_at": "2026-11-29T05:10:03Z",
   "window": {
-    "start": "2026-10-31",
-    "end": "2026-11-28",
+    "start": "2026-11-01",
+    "end": "2026-11-29",
     "days": 28
   },
   "totals": {
-    "commits": 280,
+    "commits": 278,
     "prs_merged": 35,
-    "prs_opened": 144,
+    "prs_opened": 142,
     "contributors": 11,
     "releases": 15,
     "repos_active": 11
@@ -38,9 +38,9 @@
         0,
         0,
         0,
-        6,
-        54,
-        4,
+        7,
+        55,
+        2,
         14
       ]
     },
@@ -83,7 +83,7 @@
       "open_issues": 6,
       "open_prs": 92,
       "default_branch": "master",
-      "commits_28d": 43,
+      "commits_28d": 42,
       "commits_7d": 20,
       "prs_merged_28d": 1,
       "contributors_28d": 5,
@@ -98,7 +98,7 @@
         0,
         0,
         0,
-        3,
+        2,
         6,
         14,
         20
@@ -233,7 +233,7 @@
       "open_issues": 1,
       "open_prs": 1,
       "default_branch": "master",
-      "commits_28d": 7,
+      "commits_28d": 6,
       "commits_7d": 1,
       "prs_merged_28d": 1,
       "contributors_28d": 2,
@@ -248,7 +248,7 @@
         0,
         0,
         0,
-        3,
+        2,
         1,
         2,
         1
@@ -476,7 +476,7 @@
       "login": "BeniaminDrasovean",
       "avatar_url": "https://avatars.githubusercontent.com/u/41014070?v=4",
       "html_url": "https://github.com/BeniaminDrasovean",
-      "commits_28d": 18,
+      "commits_28d": 16,
       "prs_merged_28d": 0,
       "repos_touched": 3,
       "highlighted": false
@@ -650,7 +650,6 @@
     }
   ],
   "daily_commits": [
-    2,
     1,
     5,
     19,
@@ -677,6 +676,7 @@
     21,
     20,
     7,
-    9
+    9,
+    0
   ]
 }
