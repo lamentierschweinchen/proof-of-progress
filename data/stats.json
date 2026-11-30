@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-29T05:10:03Z",
+  "generated_at": "2026-11-30T05:09:59Z",
   "window": {
-    "start": "2026-11-01",
-    "end": "2026-11-29",
+    "start": "2026-11-02",
+    "end": "2026-11-30",
     "days": 28
   },
   "totals": {
-    "commits": 278,
+    "commits": 277,
     "prs_merged": 35,
-    "prs_opened": 142,
+    "prs_opened": 144,
     "contributors": 11,
     "releases": 15,
     "repos_active": 11
@@ -39,8 +39,8 @@
         0,
         0,
         7,
-        55,
-        2,
+        57,
+        0,
         14
       ]
     },
@@ -143,7 +143,7 @@
       "open_issues": 8,
       "open_prs": 30,
       "default_branch": "master",
-      "commits_28d": 28,
+      "commits_28d": 27,
       "commits_7d": 0,
       "prs_merged_28d": 3,
       "contributors_28d": 1,
@@ -158,7 +158,7 @@
         0,
         0,
         0,
-        24,
+        23,
         0,
         4,
         0
@@ -440,7 +440,7 @@
       "login": "andrei-marinica",
       "avatar_url": "https://avatars.githubusercontent.com/u/26074099?v=4",
       "html_url": "https://github.com/andrei-marinica",
-      "commits_28d": 105,
+      "commits_28d": 104,
       "prs_merged_28d": 13,
       "repos_touched": 2,
       "highlighted": false
@@ -650,7 +650,6 @@
     }
   ],
   "daily_commits": [
-    1,
     5,
     19,
     14,
@@ -677,6 +676,7 @@
     20,
     7,
     9,
+    0,
     0
   ]
 }

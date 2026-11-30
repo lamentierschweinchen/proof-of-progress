@@ -4,6 +4,7 @@ Most recent first. One row per daily digest. TL;DR captures the headline.
 
 | Date | TL;DR | Link |
 |---|---|---|
+| 2026-11-30 | Quiet day: no new watchlist commits, merges or releases; year 2 inflation value still not on API `main` ahead of epoch 2316 (about 6 Dec). Stats: 277 commits / 35 PRs merged, 28d. | [digest](digests/2026-11-30.md) |
 | 2026-11-29 | Quiet day: no new watchlist commits, merges or releases; year 2 inflation value still not on API `main` ahead of epoch 2316 (about 6 Dec). Stats: 278 commits / 35 PRs merged, 28d. | [digest](digests/2026-11-29.md) |
 | 2026-11-28 | Staking v5 year 2 inflation added to API (`development`) and delegation service ahead of mainnet epoch 2316 (about 6 Dec); proxy v1.5.4 pre-release; API adopts sdk-nestjs 7.4.0. Stats: 280 commits / 35 PRs merged, 28d. | [digest](digests/2026-11-28.md) |
 | 2026-11-27 | Quiet window: proxy #524 fixes process status for in-shard refunds (unreleased); sdk-core 16 upgrade PRs open in nestjs and native-auth-server. Stats: 281 commits / 35 PRs merged, 28d. | [digest](digests/2026-11-27.md) |
