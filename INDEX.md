@@ -4,6 +4,7 @@ Most recent first. One row per daily digest. TL;DR captures the headline.
 
 | Date | TL;DR | Link |
 |---|---|---|
+| 2026-12-02 | Quiet day: no watchlist commits, merges or releases; year 2 inflation value still not on API `main`, epoch 2311 with 2316 about 6 Dec. Stats: 254 commits / 33 PRs merged, 28d. | [digest](digests/2026-12-02.md) |
 | 2026-12-01 | Quiet day: no substantive watchlist commits, merges or releases; year 2 inflation value still not on API `main` ahead of epoch 2316 (about 6 Dec). Stats: 271 commits / 34 PRs merged, 28d. | [digest](digests/2026-12-01.md) |
 | 2026-11-30 | Quiet day: no new watchlist commits, merges or releases; year 2 inflation value still not on API `main` ahead of epoch 2316 (about 6 Dec). Stats: 277 commits / 35 PRs merged, 28d. | [digest](digests/2026-11-30.md) |
 | 2026-11-29 | Quiet day: no new watchlist commits, merges or releases; year 2 inflation value still not on API `main` ahead of epoch 2316 (about 6 Dec). Stats: 278 commits / 35 PRs merged, 28d. | [digest](digests/2026-11-29.md) |
