@@ -1,19 +1,79 @@
 {
-  "generated_at": "2026-12-02T05:09:46Z",
+  "generated_at": "2026-12-03T05:09:17Z",
   "window": {
-    "start": "2026-11-04",
-    "end": "2026-12-02",
+    "start": "2026-11-05",
+    "end": "2026-12-03",
     "days": 28
   },
   "totals": {
-    "commits": 254,
+    "commits": 378,
     "prs_merged": 33,
-    "prs_opened": 135,
-    "contributors": 11,
+    "prs_opened": 145,
+    "contributors": 13,
     "releases": 15,
     "repos_active": 11
   },
   "repos": [
+    {
+      "name": "mx-chain-go",
+      "full_name": "multiversx/mx-chain-go",
+      "url": "https://github.com/multiversx/mx-chain-go",
+      "description": "\u26a1 The official implementation of the MultiversX blockchain protocol, written in golang.",
+      "stars": 953,
+      "open_issues": 6,
+      "open_prs": 93,
+      "default_branch": "master",
+      "commits_28d": 100,
+      "commits_7d": 15,
+      "prs_merged_28d": 1,
+      "contributors_28d": 8,
+      "last_commit_at": "2026-12-02T13:09:04Z",
+      "last_commit_message": "Merge tag 'v2.1.11' into SF-2.0",
+      "weekly_commits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        19,
+        50,
+        15
+      ]
+    },
+    {
+      "name": "mx-chain-vm-go",
+      "full_name": "multiversx/mx-chain-vm-go",
+      "url": "https://github.com/multiversx/mx-chain-vm-go",
+      "description": "The Virtual Machine for executing WASM Smart Contracts on the MultiversX blockchain. Based on Wasmer, but in principle also supports any other executing engine.",
+      "stars": 90,
+      "open_issues": 8,
+      "open_prs": 30,
+      "default_branch": "master",
+      "commits_28d": 95,
+      "commits_7d": 18,
+      "prs_merged_28d": 3,
+      "contributors_28d": 4,
+      "last_commit_at": "2026-12-02T11:10:15Z",
+      "last_commit_message": "Merge commit from fork",
+      "weekly_commits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13,
+        14,
+        50,
+        18
+      ]
+    },
     {
       "name": "mx-sdk-rs",
       "full_name": "multiversx/mx-sdk-rs",
@@ -23,8 +83,8 @@
       "open_issues": 7,
       "open_prs": 39,
       "default_branch": "master",
-      "commits_28d": 75,
-      "commits_7d": 14,
+      "commits_28d": 72,
+      "commits_7d": 0,
       "prs_merged_28d": 9,
       "contributors_28d": 2,
       "last_commit_at": "2026-11-25T16:56:52Z",
@@ -38,40 +98,10 @@
         0,
         0,
         0,
-        39,
-        22,
-        0,
-        14
-      ]
-    },
-    {
-      "name": "mx-chain-go",
-      "full_name": "multiversx/mx-chain-go",
-      "url": "https://github.com/multiversx/mx-chain-go",
-      "description": "\u26a1 The official implementation of the MultiversX blockchain protocol, written in golang.",
-      "stars": 953,
-      "open_issues": 6,
-      "open_prs": 93,
-      "default_branch": "master",
-      "commits_28d": 41,
-      "commits_7d": 5,
-      "prs_merged_28d": 1,
-      "contributors_28d": 5,
-      "last_commit_at": "2026-11-30T21:57:05Z",
-      "last_commit_message": "Bump github.com/pion/dtls/v3 from 3.1.2 to 3.1.13",
-      "weekly_commits": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        15,
-        19,
-        5
+        40,
+        18,
+        14,
+        0
       ]
     },
     {
@@ -83,7 +113,7 @@
       "open_issues": 7,
       "open_prs": 15,
       "default_branch": "main",
-      "commits_28d": 40,
+      "commits_28d": 39,
       "commits_7d": 9,
       "prs_merged_28d": 10,
       "contributors_28d": 1,
@@ -98,9 +128,9 @@
         0,
         0,
         0,
-        17,
-        9,
-        5,
+        16,
+        10,
+        4,
         9
       ]
     },
@@ -114,7 +144,7 @@
       "open_prs": 13,
       "default_branch": "main",
       "commits_28d": 36,
-      "commits_7d": 6,
+      "commits_7d": 3,
       "prs_merged_28d": 7,
       "contributors_28d": 1,
       "last_commit_at": "2026-11-26T09:39:09Z",
@@ -128,40 +158,10 @@
         0,
         0,
         0,
-        9,
         11,
         10,
-        6
-      ]
-    },
-    {
-      "name": "mx-chain-vm-go",
-      "full_name": "multiversx/mx-chain-vm-go",
-      "url": "https://github.com/multiversx/mx-chain-vm-go",
-      "description": "The Virtual Machine for executing WASM Smart Contracts on the MultiversX blockchain. Based on Wasmer, but in principle also supports any other executing engine.",
-      "stars": 90,
-      "open_issues": 8,
-      "open_prs": 30,
-      "default_branch": "master",
-      "commits_28d": 21,
-      "commits_7d": 0,
-      "prs_merged_28d": 3,
-      "contributors_28d": 1,
-      "last_commit_at": "2026-11-17T10:57:52Z",
-      "last_commit_message": "Merge pull request #999 from multiversx/wasmer-stack-fix",
-      "weekly_commits": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        17,
-        4,
-        0,
-        0
+        12,
+        3
       ]
     },
     {
@@ -173,7 +173,7 @@
       "open_issues": 0,
       "open_prs": 0,
       "default_branch": "main",
-      "commits_28d": 19,
+      "commits_28d": 13,
       "commits_7d": 0,
       "prs_merged_28d": 0,
       "contributors_28d": 1,
@@ -188,8 +188,8 @@
         0,
         0,
         0,
-        16,
-        3,
+        13,
+        0,
         0,
         0
       ]
@@ -218,9 +218,9 @@
         0,
         0,
         0,
-        0,
-        8,
-        3,
+        1,
+        9,
+        1,
         0
       ]
     },
@@ -231,14 +231,14 @@
       "description": "MultiversX blockchain node's mainnet configuration repository",
       "stars": 28,
       "open_issues": 1,
-      "open_prs": 1,
+      "open_prs": 2,
       "default_branch": "master",
-      "commits_28d": 4,
-      "commits_7d": 0,
+      "commits_28d": 5,
+      "commits_7d": 1,
       "prs_merged_28d": 1,
       "contributors_28d": 1,
-      "last_commit_at": "2026-11-23T12:26:00Z",
-      "last_commit_message": "Configure trie memory budgets for import-db feature benchmark",
+      "last_commit_at": "2026-12-02T11:22:49Z",
+      "last_commit_message": "update configs and binary",
       "weekly_commits": [
         0,
         0,
@@ -248,10 +248,10 @@
         0,
         0,
         0,
-        0,
+        1,
         2,
-        2,
-        0
+        1,
+        1
       ]
     },
     {
@@ -264,7 +264,7 @@
       "open_prs": 3,
       "default_branch": "master",
       "commits_28d": 3,
-      "commits_7d": 3,
+      "commits_7d": 2,
       "prs_merged_28d": 1,
       "contributors_28d": 2,
       "last_commit_at": "2026-11-26T12:38:02Z",
@@ -280,8 +280,8 @@
         0,
         0,
         0,
-        0,
-        3
+        1,
+        2
       ]
     },
     {
@@ -309,8 +309,8 @@
         0,
         0,
         0,
-        1,
-        1,
+        2,
+        0,
         0
       ]
     },
@@ -440,7 +440,7 @@
       "login": "andrei-marinica",
       "avatar_url": "https://avatars.githubusercontent.com/u/26074099?v=4",
       "html_url": "https://github.com/andrei-marinica",
-      "commits_28d": 95,
+      "commits_28d": 156,
       "prs_merged_28d": 12,
       "repos_touched": 2,
       "highlighted": false
@@ -449,7 +449,7 @@
       "login": "stefangutica",
       "avatar_url": "https://avatars.githubusercontent.com/u/123564494?v=4",
       "html_url": "https://github.com/stefangutica",
-      "commits_28d": 40,
+      "commits_28d": 39,
       "prs_merged_28d": 10,
       "repos_touched": 1,
       "highlighted": false
@@ -464,11 +464,11 @@
       "highlighted": false
     },
     {
-      "login": "radumojic",
-      "avatar_url": "https://avatars.githubusercontent.com/u/74196626?v=4",
-      "html_url": "https://github.com/radumojic",
-      "commits_28d": 19,
-      "prs_merged_28d": 0,
+      "login": "AdoAdoAdo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/36338271?v=4",
+      "html_url": "https://github.com/AdoAdoAdo",
+      "commits_28d": 32,
+      "prs_merged_28d": 1,
       "repos_touched": 1,
       "highlighted": false
     },
@@ -476,16 +476,25 @@
       "login": "miiu96",
       "avatar_url": "https://avatars.githubusercontent.com/u/50499646?v=4",
       "html_url": "https://github.com/miiu96",
-      "commits_28d": 15,
+      "commits_28d": 22,
       "prs_merged_28d": 2,
-      "repos_touched": 3,
+      "repos_touched": 5,
       "highlighted": false
+    },
+    {
+      "login": "sasurobert",
+      "avatar_url": "https://avatars.githubusercontent.com/u/713090?v=4",
+      "html_url": "https://github.com/sasurobert",
+      "commits_28d": 19,
+      "prs_merged_28d": 0,
+      "repos_touched": 2,
+      "highlighted": true
     },
     {
       "login": "BeniaminDrasovean",
       "avatar_url": "https://avatars.githubusercontent.com/u/41014070?v=4",
       "html_url": "https://github.com/BeniaminDrasovean",
-      "commits_28d": 14,
+      "commits_28d": 18,
       "prs_merged_28d": 0,
       "repos_touched": 2,
       "highlighted": false
@@ -494,9 +503,18 @@
       "login": "axenteoctavian",
       "avatar_url": "https://avatars.githubusercontent.com/u/45915201?v=4",
       "html_url": "https://github.com/axenteoctavian",
-      "commits_28d": 13,
+      "commits_28d": 14,
       "prs_merged_28d": 1,
       "repos_touched": 2,
+      "highlighted": false
+    },
+    {
+      "login": "radumojic",
+      "avatar_url": "https://avatars.githubusercontent.com/u/74196626?v=4",
+      "html_url": "https://github.com/radumojic",
+      "commits_28d": 13,
+      "prs_merged_28d": 0,
+      "repos_touched": 1,
       "highlighted": false
     },
     {
@@ -507,34 +525,40 @@
       "prs_merged_28d": 0,
       "repos_touched": 2,
       "highlighted": false
-    },
-    {
-      "login": "AdoAdoAdo",
-      "avatar_url": "https://avatars.githubusercontent.com/u/36338271?v=4",
-      "html_url": "https://github.com/AdoAdoAdo",
-      "commits_28d": 2,
-      "prs_merged_28d": 1,
-      "repos_touched": 1,
-      "highlighted": false
-    },
-    {
-      "login": "ccorcoveanu",
-      "avatar_url": "https://avatars.githubusercontent.com/u/12337100?v=4",
-      "html_url": "https://github.com/ccorcoveanu",
-      "commits_28d": 2,
-      "prs_merged_28d": 0,
-      "repos_touched": 1,
-      "highlighted": false
     }
   ],
   "recent_releases": [
+    {
+      "repo": "mx-chain-mainnet-config",
+      "tag": "v2.1.11.0",
+      "name": "v2.1.11.0",
+      "published_at": "2026-12-02T11:33:36Z",
+      "url": "https://github.com/multiversx/mx-chain-mainnet-config/releases/tag/v2.1.11.0",
+      "is_prerelease": false
+    },
+    {
+      "repo": "mx-chain-go",
+      "tag": "v2.1.11",
+      "name": "v2.1.11",
+      "published_at": "2026-12-02T11:21:26Z",
+      "url": "https://github.com/multiversx/mx-chain-go/releases/tag/v2.1.11",
+      "is_prerelease": false
+    },
+    {
+      "repo": "mx-chain-vm-go",
+      "tag": "v1.5.54",
+      "name": "v1.5.54",
+      "published_at": "2026-12-02T11:11:19Z",
+      "url": "https://github.com/multiversx/mx-chain-vm-go/releases/tag/v1.5.54",
+      "is_prerelease": false
+    },
     {
       "repo": "mx-chain-proxy-go",
       "tag": "v1.5.4",
       "name": "v1.5.4",
       "published_at": "2026-11-27T13:24:23Z",
       "url": "https://github.com/multiversx/mx-chain-proxy-go/releases/tag/v1.5.4",
-      "is_prerelease": true
+      "is_prerelease": false
     },
     {
       "repo": "mx-sdk-js-core",
@@ -623,60 +647,36 @@
       "published_at": "2026-10-20T11:37:04Z",
       "url": "https://github.com/multiversx/mx-chain-es-indexer-go/releases/tag/v1.10.6",
       "is_prerelease": false
-    },
-    {
-      "repo": "mx-bridge-eth-go",
-      "tag": "v3.0.23",
-      "name": "v3.0.23",
-      "published_at": "2026-10-14T07:51:56Z",
-      "url": "https://github.com/multiversx/mx-bridge-eth-go/releases/tag/v3.0.23",
-      "is_prerelease": false
-    },
-    {
-      "repo": "mx-chain-proxy-go",
-      "tag": "v1.5.3",
-      "name": "v1.5.3",
-      "published_at": "2026-10-12T11:41:57Z",
-      "url": "https://github.com/multiversx/mx-chain-proxy-go/releases/tag/v1.5.3",
-      "is_prerelease": false
-    },
-    {
-      "repo": "mx-chain-mainnet-config",
-      "tag": "v2.1.8.0",
-      "name": "v2.1.8.0",
-      "published_at": "2026-10-06T13:20:57Z",
-      "url": "https://github.com/multiversx/mx-chain-mainnet-config/releases/tag/v2.1.8.0",
-      "is_prerelease": true
     }
   ],
   "daily_commits": [
-    14,
-    21,
+    23,
     10,
     1,
     1,
-    29,
-    24,
-    15,
-    3,
-    19,
+    31,
+    28,
+    17,
+    5,
+    20,
     5,
     2,
-    3,
-    28,
-    6,
-    8,
-    0,
-    0,
-    0,
+    18,
+    27,
     7,
+    22,
+    34,
+    0,
+    0,
+    16,
+    38,
+    25,
+    14,
     21,
-    20,
-    7,
-    9,
     0,
     0,
-    1,
-    0
+    0,
+    0,
+    13
   ]
 }
