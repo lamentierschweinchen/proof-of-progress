@@ -1,19 +1,49 @@
 {
-  "generated_at": "2026-12-04T05:09:17Z",
+  "generated_at": "2026-12-05T05:09:33Z",
   "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-04",
+    "start": "2026-11-07",
+    "end": "2026-12-05",
     "days": 28
   },
   "totals": {
-    "commits": 363,
+    "commits": 371,
     "prs_merged": 31,
-    "prs_opened": 144,
+    "prs_opened": 147,
     "contributors": 13,
     "releases": 15,
     "repos_active": 11
   },
   "repos": [
+    {
+      "name": "mx-chain-vm-go",
+      "full_name": "multiversx/mx-chain-vm-go",
+      "url": "https://github.com/multiversx/mx-chain-vm-go",
+      "description": "The Virtual Machine for executing WASM Smart Contracts on the MultiversX blockchain. Based on Wasmer, but in principle also supports any other executing engine.",
+      "stars": 90,
+      "open_issues": 8,
+      "open_prs": 33,
+      "default_branch": "master",
+      "commits_28d": 99,
+      "commits_7d": 18,
+      "prs_merged_28d": 1,
+      "contributors_28d": 4,
+      "last_commit_at": "2026-12-04T16:24:08Z",
+      "last_commit_message": "importa alias: vmhost/mock -> hostmock",
+      "weekly_commits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        44,
+        36,
+        18
+      ]
+    },
     {
       "name": "mx-chain-go",
       "full_name": "multiversx/mx-chain-go",
@@ -24,7 +54,7 @@
       "open_prs": 84,
       "default_branch": "master",
       "commits_28d": 98,
-      "commits_7d": 14,
+      "commits_7d": 11,
       "prs_merged_28d": 1,
       "contributors_28d": 8,
       "last_commit_at": "2026-12-04T04:32:58Z",
@@ -38,40 +68,10 @@
         0,
         0,
         0,
-        15,
-        23,
-        46,
-        14
-      ]
-    },
-    {
-      "name": "mx-chain-vm-go",
-      "full_name": "multiversx/mx-chain-vm-go",
-      "url": "https://github.com/multiversx/mx-chain-vm-go",
-      "description": "The Virtual Machine for executing WASM Smart Contracts on the MultiversX blockchain. Based on Wasmer, but in principle also supports any other executing engine.",
-      "stars": 90,
-      "open_issues": 8,
-      "open_prs": 30,
-      "default_branch": "master",
-      "commits_28d": 87,
-      "commits_7d": 3,
-      "prs_merged_28d": 1,
-      "contributors_28d": 4,
-      "last_commit_at": "2026-12-02T11:10:15Z",
-      "last_commit_message": "Merge commit from fork",
-      "weekly_commits": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        6,
-        33,
-        45,
-        3
+        16,
+        36,
+        35,
+        11
       ]
     },
     {
@@ -98,40 +98,10 @@
         0,
         0,
         0,
-        43,
-        15,
+        54,
+        4,
         14,
         0
-      ]
-    },
-    {
-      "name": "mx-api-service",
-      "full_name": "multiversx/mx-api-service",
-      "url": "https://github.com/multiversx/mx-api-service",
-      "description": "Unified REST API facade for providing data related to the MultiversX blockchain",
-      "stars": 36,
-      "open_issues": 7,
-      "open_prs": 15,
-      "default_branch": "main",
-      "commits_28d": 37,
-      "commits_7d": 10,
-      "prs_merged_28d": 9,
-      "contributors_28d": 1,
-      "last_commit_at": "2026-12-03T12:58:33Z",
-      "last_commit_message": "Trigger vault",
-      "weekly_commits": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        16,
-        11,
-        0,
-        10
       ]
     },
     {
@@ -158,10 +128,40 @@
         0,
         0,
         0,
-        11,
-        11,
+        12,
+        10,
         14,
         0
+      ]
+    },
+    {
+      "name": "mx-api-service",
+      "full_name": "multiversx/mx-api-service",
+      "url": "https://github.com/multiversx/mx-api-service",
+      "description": "Unified REST API facade for providing data related to the MultiversX blockchain",
+      "stars": 36,
+      "open_issues": 7,
+      "open_prs": 15,
+      "default_branch": "main",
+      "commits_28d": 31,
+      "commits_7d": 1,
+      "prs_merged_28d": 8,
+      "contributors_28d": 1,
+      "last_commit_at": "2026-12-03T12:58:33Z",
+      "last_commit_message": "Trigger vault",
+      "weekly_commits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        10,
+        9,
+        1
       ]
     },
     {
@@ -218,10 +218,40 @@
         0,
         0,
         0,
-        1,
-        9,
+        7,
+        3,
         1,
         0
+      ]
+    },
+    {
+      "name": "mx-chain-simulator-go",
+      "full_name": "multiversx/mx-chain-simulator-go",
+      "url": "https://github.com/multiversx/mx-chain-simulator-go",
+      "description": "Simulator binary based on the mx-chain-go & mx-chain-proxy-go",
+      "stars": 12,
+      "open_issues": 0,
+      "open_prs": 3,
+      "default_branch": "main",
+      "commits_28d": 4,
+      "commits_7d": 2,
+      "prs_merged_28d": 2,
+      "contributors_28d": 1,
+      "last_commit_at": "2026-12-04T08:24:05Z",
+      "last_commit_message": "Merge pull request #238 from multiversx/update-go-mod-release-2-1-11",
+      "weekly_commits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2
       ]
     },
     {
@@ -281,36 +311,6 @@
         0,
         0,
         3,
-        0
-      ]
-    },
-    {
-      "name": "mx-chain-simulator-go",
-      "full_name": "multiversx/mx-chain-simulator-go",
-      "url": "https://github.com/multiversx/mx-chain-simulator-go",
-      "description": "Simulator binary based on the mx-chain-go & mx-chain-proxy-go",
-      "stars": 12,
-      "open_issues": 0,
-      "open_prs": 3,
-      "default_branch": "main",
-      "commits_28d": 2,
-      "commits_7d": 0,
-      "prs_merged_28d": 1,
-      "contributors_28d": 1,
-      "last_commit_at": "2026-11-18T07:24:44Z",
-      "last_commit_message": "Merge pull request #236 from multiversx/go-mod-17-nov",
-      "weekly_commits": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
         0
       ]
     },
@@ -440,18 +440,9 @@
       "login": "andrei-marinica",
       "avatar_url": "https://avatars.githubusercontent.com/u/26074099?v=4",
       "html_url": "https://github.com/andrei-marinica",
-      "commits_28d": 148,
+      "commits_28d": 160,
       "prs_merged_28d": 10,
       "repos_touched": 2,
-      "highlighted": false
-    },
-    {
-      "login": "stefangutica",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123564494?v=4",
-      "html_url": "https://github.com/stefangutica",
-      "commits_28d": 37,
-      "prs_merged_28d": 9,
-      "repos_touched": 1,
       "highlighted": false
     },
     {
@@ -482,6 +473,15 @@
       "highlighted": false
     },
     {
+      "login": "stefangutica",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123564494?v=4",
+      "html_url": "https://github.com/stefangutica",
+      "commits_28d": 31,
+      "prs_merged_28d": 8,
+      "repos_touched": 1,
+      "highlighted": false
+    },
+    {
       "login": "sasurobert",
       "avatar_url": "https://avatars.githubusercontent.com/u/713090?v=4",
       "html_url": "https://github.com/sasurobert",
@@ -491,20 +491,20 @@
       "highlighted": true
     },
     {
+      "login": "axenteoctavian",
+      "avatar_url": "https://avatars.githubusercontent.com/u/45915201?v=4",
+      "html_url": "https://github.com/axenteoctavian",
+      "commits_28d": 16,
+      "prs_merged_28d": 2,
+      "repos_touched": 2,
+      "highlighted": false
+    },
+    {
       "login": "BeniaminDrasovean",
       "avatar_url": "https://avatars.githubusercontent.com/u/41014070?v=4",
       "html_url": "https://github.com/BeniaminDrasovean",
       "commits_28d": 16,
       "prs_merged_28d": 0,
-      "repos_touched": 2,
-      "highlighted": false
-    },
-    {
-      "login": "axenteoctavian",
-      "avatar_url": "https://avatars.githubusercontent.com/u/45915201?v=4",
-      "html_url": "https://github.com/axenteoctavian",
-      "commits_28d": 14,
-      "prs_merged_28d": 1,
       "repos_touched": 2,
       "highlighted": false
     },
@@ -650,8 +650,7 @@
     }
   ],
   "daily_commits": [
-    10,
-    1,
+    0,
     1,
     31,
     28,
@@ -671,12 +670,13 @@
     38,
     25,
     14,
-    21,
+    22,
     0,
     0,
     0,
     0,
     8,
-    13
+    13,
+    19
   ]
 }
