@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T05:09:33Z",
+  "generated_at": "2026-12-06T05:09:33Z",
   "window": {
-    "start": "2026-11-07",
-    "end": "2026-12-05",
+    "start": "2026-11-08",
+    "end": "2026-12-06",
     "days": 28
   },
   "totals": {
-    "commits": 371,
+    "commits": 372,
     "prs_merged": 31,
     "prs_opened": 147,
     "contributors": 13,
@@ -14,6 +14,36 @@
     "repos_active": 11
   },
   "repos": [
+    {
+      "name": "mx-chain-go",
+      "full_name": "multiversx/mx-chain-go",
+      "url": "https://github.com/multiversx/mx-chain-go",
+      "description": "\u26a1 The official implementation of the MultiversX blockchain protocol, written in golang.",
+      "stars": 953,
+      "open_issues": 6,
+      "open_prs": 84,
+      "default_branch": "master",
+      "commits_28d": 100,
+      "commits_7d": 13,
+      "prs_merged_28d": 1,
+      "contributors_28d": 8,
+      "last_commit_at": "2026-12-06T02:20:53Z",
+      "last_commit_message": "support changing account signature scheme",
+      "weekly_commits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        36,
+        35,
+        13
+      ]
+    },
     {
       "name": "mx-chain-vm-go",
       "full_name": "multiversx/mx-chain-vm-go",
@@ -45,36 +75,6 @@
       ]
     },
     {
-      "name": "mx-chain-go",
-      "full_name": "multiversx/mx-chain-go",
-      "url": "https://github.com/multiversx/mx-chain-go",
-      "description": "\u26a1 The official implementation of the MultiversX blockchain protocol, written in golang.",
-      "stars": 953,
-      "open_issues": 6,
-      "open_prs": 84,
-      "default_branch": "master",
-      "commits_28d": 98,
-      "commits_7d": 11,
-      "prs_merged_28d": 1,
-      "contributors_28d": 8,
-      "last_commit_at": "2026-12-04T04:32:58Z",
-      "last_commit_message": "Bump github.com/pion/dtls/v3 from 3.1.2 to 3.1.14",
-      "weekly_commits": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        16,
-        36,
-        35,
-        11
-      ]
-    },
-    {
       "name": "mx-sdk-rs",
       "full_name": "multiversx/mx-sdk-rs",
       "url": "https://github.com/multiversx/mx-sdk-rs",
@@ -83,7 +83,7 @@
       "open_issues": 7,
       "open_prs": 39,
       "default_branch": "master",
-      "commits_28d": 72,
+      "commits_28d": 71,
       "commits_7d": 0,
       "prs_merged_28d": 9,
       "contributors_28d": 2,
@@ -98,8 +98,8 @@
         0,
         0,
         0,
-        54,
-        4,
+        55,
+        2,
         14,
         0
       ]
@@ -440,7 +440,7 @@
       "login": "andrei-marinica",
       "avatar_url": "https://avatars.githubusercontent.com/u/26074099?v=4",
       "html_url": "https://github.com/andrei-marinica",
-      "commits_28d": 160,
+      "commits_28d": 159,
       "prs_merged_28d": 10,
       "repos_touched": 2,
       "highlighted": false
@@ -467,7 +467,7 @@
       "login": "AdoAdoAdo",
       "avatar_url": "https://avatars.githubusercontent.com/u/36338271?v=4",
       "html_url": "https://github.com/AdoAdoAdo",
-      "commits_28d": 32,
+      "commits_28d": 34,
       "prs_merged_28d": 1,
       "repos_touched": 1,
       "highlighted": false
@@ -651,7 +651,6 @@
   ],
   "daily_commits": [
     0,
-    1,
     31,
     28,
     17,
@@ -676,7 +675,8 @@
     0,
     0,
     8,
-    13,
-    19
+    14,
+    19,
+    0
   ]
 }
