@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-06T05:09:33Z",
+  "generated_at": "2026-12-07T05:09:35Z",
   "window": {
-    "start": "2026-11-08",
-    "end": "2026-12-06",
+    "start": "2026-11-09",
+    "end": "2026-12-07",
     "days": 28
   },
   "totals": {
     "commits": 372,
     "prs_merged": 31,
-    "prs_opened": 147,
+    "prs_opened": 148,
     "contributors": 13,
     "releases": 15,
     "repos_active": 11
@@ -98,8 +98,8 @@
         0,
         0,
         0,
-        55,
-        2,
+        57,
+        0,
         14,
         0
       ]
@@ -139,7 +139,7 @@
       "full_name": "multiversx/mx-api-service",
       "url": "https://github.com/multiversx/mx-api-service",
       "description": "Unified REST API facade for providing data related to the MultiversX blockchain",
-      "stars": 36,
+      "stars": 37,
       "open_issues": 7,
       "open_prs": 15,
       "default_branch": "main",
@@ -650,7 +650,6 @@
     }
   ],
   "daily_commits": [
-    0,
     31,
     28,
     17,
@@ -677,6 +676,7 @@
     8,
     14,
     19,
-    0
+    0,
+    1
   ]
 }
