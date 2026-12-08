@@ -1,19 +1,49 @@
 {
-  "generated_at": "2026-12-07T05:09:35Z",
+  "generated_at": "2026-12-08T05:09:42Z",
   "window": {
-    "start": "2026-11-09",
-    "end": "2026-12-07",
+    "start": "2026-11-10",
+    "end": "2026-12-08",
     "days": 28
   },
   "totals": {
-    "commits": 372,
+    "commits": 367,
     "prs_merged": 31,
-    "prs_opened": 148,
+    "prs_opened": 134,
     "contributors": 13,
     "releases": 15,
     "repos_active": 11
   },
   "repos": [
+    {
+      "name": "mx-chain-vm-go",
+      "full_name": "multiversx/mx-chain-vm-go",
+      "url": "https://github.com/multiversx/mx-chain-vm-go",
+      "description": "The Virtual Machine for executing WASM Smart Contracts on the MultiversX blockchain. Based on Wasmer, but in principle also supports any other executing engine.",
+      "stars": 90,
+      "open_issues": 8,
+      "open_prs": 32,
+      "default_branch": "master",
+      "commits_28d": 106,
+      "commits_7d": 25,
+      "prs_merged_28d": 3,
+      "contributors_28d": 4,
+      "last_commit_at": "2026-12-07T22:45:33Z",
+      "last_commit_message": "executor binary upgrade",
+      "weekly_commits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        50,
+        24,
+        25
+      ]
+    },
     {
       "name": "mx-chain-go",
       "full_name": "multiversx/mx-chain-go",
@@ -24,11 +54,11 @@
       "open_prs": 84,
       "default_branch": "master",
       "commits_28d": 100,
-      "commits_7d": 13,
+      "commits_7d": 15,
       "prs_merged_28d": 1,
       "contributors_28d": 8,
-      "last_commit_at": "2026-12-06T02:20:53Z",
-      "last_commit_message": "support changing account signature scheme",
+      "last_commit_at": "2026-12-07T08:29:16Z",
+      "last_commit_message": "fix after merge",
       "weekly_commits": [
         0,
         0,
@@ -38,40 +68,10 @@
         0,
         0,
         0,
-        16,
-        36,
-        35,
-        13
-      ]
-    },
-    {
-      "name": "mx-chain-vm-go",
-      "full_name": "multiversx/mx-chain-vm-go",
-      "url": "https://github.com/multiversx/mx-chain-vm-go",
-      "description": "The Virtual Machine for executing WASM Smart Contracts on the MultiversX blockchain. Based on Wasmer, but in principle also supports any other executing engine.",
-      "stars": 90,
-      "open_issues": 8,
-      "open_prs": 33,
-      "default_branch": "master",
-      "commits_28d": 99,
-      "commits_7d": 18,
-      "prs_merged_28d": 1,
-      "contributors_28d": 4,
-      "last_commit_at": "2026-12-04T16:24:08Z",
-      "last_commit_message": "importa alias: vmhost/mock -> hostmock",
-      "weekly_commits": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        44,
-        36,
-        18
+        24,
+        33,
+        28,
+        15
       ]
     },
     {
@@ -81,14 +81,14 @@
       "description": "\ud83e\udd80 MultiversX SpaceCraft framework for Rust. Contains: a smart contract framework; a complete smart contract build solution; a large collection of example smart contracts; a testing framework and debugger (including a VM model); real blockchain interaction; various other tools.",
       "stars": 193,
       "open_issues": 7,
-      "open_prs": 39,
+      "open_prs": 40,
       "default_branch": "master",
-      "commits_28d": 71,
-      "commits_7d": 0,
-      "prs_merged_28d": 9,
+      "commits_28d": 57,
+      "commits_7d": 6,
+      "prs_merged_28d": 8,
       "contributors_28d": 2,
-      "last_commit_at": "2026-11-25T16:56:52Z",
-      "last_commit_message": "Merge pull request #2442 from multiversx/sdk-api",
+      "last_commit_at": "2026-12-07T17:33:24Z",
+      "last_commit_message": "vm - update executor dependency",
       "weekly_commits": [
         0,
         0,
@@ -98,10 +98,10 @@
         0,
         0,
         0,
-        57,
+        37,
         0,
         14,
-        0
+        6
       ]
     },
     {
@@ -111,14 +111,14 @@
       "description": " MultiversX SDK for interacting with the MultiversX blockchain (in general) and Smart Contracts (in particular). ",
       "stars": 73,
       "open_issues": 6,
-      "open_prs": 13,
+      "open_prs": 11,
       "default_branch": "main",
-      "commits_28d": 36,
-      "commits_7d": 0,
-      "prs_merged_28d": 7,
+      "commits_28d": 40,
+      "commits_7d": 7,
+      "prs_merged_28d": 8,
       "contributors_28d": 1,
-      "last_commit_at": "2026-11-26T09:39:09Z",
-      "last_commit_message": "update eslint",
+      "last_commit_at": "2026-12-07T11:57:41Z",
+      "last_commit_message": "Merge branch 'feat/next' into bls-2-noble",
       "weekly_commits": [
         0,
         0,
@@ -128,10 +128,10 @@
         0,
         0,
         0,
-        12,
         10,
-        14,
-        0
+        10,
+        13,
+        7
       ]
     },
     {
@@ -143,9 +143,9 @@
       "open_issues": 7,
       "open_prs": 15,
       "default_branch": "main",
-      "commits_28d": 31,
+      "commits_28d": 24,
       "commits_7d": 1,
-      "prs_merged_28d": 8,
+      "prs_merged_28d": 5,
       "contributors_28d": 1,
       "last_commit_at": "2026-12-03T12:58:33Z",
       "last_commit_message": "Trigger vault",
@@ -158,40 +158,10 @@
         0,
         0,
         0,
-        11,
+        4,
         10,
         9,
         1
-      ]
-    },
-    {
-      "name": "mx-chain-mainnet-config",
-      "full_name": "multiversx/mx-chain-mainnet-config",
-      "url": "https://github.com/multiversx/mx-chain-mainnet-config",
-      "description": "MultiversX blockchain node's mainnet configuration repository",
-      "stars": 28,
-      "open_issues": 1,
-      "open_prs": 2,
-      "default_branch": "master",
-      "commits_28d": 12,
-      "commits_7d": 8,
-      "prs_merged_28d": 2,
-      "contributors_28d": 1,
-      "last_commit_at": "2026-12-03T09:20:54Z",
-      "last_commit_message": "fix",
-      "weekly_commits": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        2,
-        1,
-        8
       ]
     },
     {
@@ -203,12 +173,12 @@
       "open_issues": 1,
       "open_prs": 4,
       "default_branch": "master",
-      "commits_28d": 11,
-      "commits_7d": 0,
+      "commits_28d": 14,
+      "commits_7d": 3,
       "prs_merged_28d": 0,
       "contributors_28d": 1,
-      "last_commit_at": "2026-11-24T13:20:34Z",
-      "last_commit_message": "more fixes",
+      "last_commit_at": "2026-12-07T13:42:11Z",
+      "last_commit_message": "fixes",
       "weekly_commits": [
         0,
         0,
@@ -218,10 +188,40 @@
         0,
         0,
         0,
-        7,
-        3,
+        8,
+        2,
         1,
-        0
+        3
+      ]
+    },
+    {
+      "name": "mx-chain-mainnet-config",
+      "full_name": "multiversx/mx-chain-mainnet-config",
+      "url": "https://github.com/multiversx/mx-chain-mainnet-config",
+      "description": "MultiversX blockchain node's mainnet configuration repository",
+      "stars": 28,
+      "open_issues": 1,
+      "open_prs": 1,
+      "default_branch": "master",
+      "commits_28d": 14,
+      "commits_7d": 10,
+      "prs_merged_28d": 3,
+      "contributors_28d": 2,
+      "last_commit_at": "2026-12-07T09:26:49Z",
+      "last_commit_message": "Merge pull request #290 from multiversx/action-run-observer",
+      "weekly_commits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        0,
+        10
       ]
     },
     {
@@ -440,8 +440,8 @@
       "login": "andrei-marinica",
       "avatar_url": "https://avatars.githubusercontent.com/u/26074099?v=4",
       "html_url": "https://github.com/andrei-marinica",
-      "commits_28d": 159,
-      "prs_merged_28d": 10,
+      "commits_28d": 152,
+      "prs_merged_28d": 11,
       "repos_touched": 2,
       "highlighted": false
     },
@@ -449,8 +449,8 @@
       "login": "popenta",
       "avatar_url": "https://avatars.githubusercontent.com/u/73281061?v=4",
       "html_url": "https://github.com/popenta",
-      "commits_28d": 36,
-      "prs_merged_28d": 7,
+      "commits_28d": 40,
+      "prs_merged_28d": 8,
       "repos_touched": 1,
       "highlighted": false
     },
@@ -458,8 +458,8 @@
       "login": "miiu96",
       "avatar_url": "https://avatars.githubusercontent.com/u/50499646?v=4",
       "html_url": "https://github.com/miiu96",
-      "commits_28d": 34,
-      "prs_merged_28d": 3,
+      "commits_28d": 37,
+      "prs_merged_28d": 4,
       "repos_touched": 5,
       "highlighted": false
     },
@@ -467,7 +467,7 @@
       "login": "AdoAdoAdo",
       "avatar_url": "https://avatars.githubusercontent.com/u/36338271?v=4",
       "html_url": "https://github.com/AdoAdoAdo",
-      "commits_28d": 34,
+      "commits_28d": 33,
       "prs_merged_28d": 1,
       "repos_touched": 1,
       "highlighted": false
@@ -476,9 +476,18 @@
       "login": "stefangutica",
       "avatar_url": "https://avatars.githubusercontent.com/u/123564494?v=4",
       "html_url": "https://github.com/stefangutica",
-      "commits_28d": 31,
-      "prs_merged_28d": 8,
+      "commits_28d": 24,
+      "prs_merged_28d": 5,
       "repos_touched": 1,
+      "highlighted": false
+    },
+    {
+      "login": "BeniaminDrasovean",
+      "avatar_url": "https://avatars.githubusercontent.com/u/41014070?v=4",
+      "html_url": "https://github.com/BeniaminDrasovean",
+      "commits_28d": 19,
+      "prs_merged_28d": 0,
+      "repos_touched": 3,
       "highlighted": false
     },
     {
@@ -496,15 +505,6 @@
       "html_url": "https://github.com/axenteoctavian",
       "commits_28d": 16,
       "prs_merged_28d": 2,
-      "repos_touched": 2,
-      "highlighted": false
-    },
-    {
-      "login": "BeniaminDrasovean",
-      "avatar_url": "https://avatars.githubusercontent.com/u/41014070?v=4",
-      "html_url": "https://github.com/BeniaminDrasovean",
-      "commits_28d": 16,
-      "prs_merged_28d": 0,
       "repos_touched": 2,
       "highlighted": false
     },
@@ -650,8 +650,7 @@
     }
   ],
   "daily_commits": [
-    31,
-    28,
+    27,
     17,
     5,
     20,
@@ -677,6 +676,7 @@
     14,
     19,
     0,
-    1
+    3,
+    25
   ]
 }
