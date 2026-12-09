@@ -4,6 +4,7 @@ Most recent first. One row per daily digest. TL;DR captures the headline.
 
 | Date | TL;DR | Link |
 |---|---|---|
+| 2026-12-09 | Wasmer 7 executor port and Go VM executor update merged into the cleanup release branches; release-candidate and flag-cleanup drafts opened for both repos; no releases. Stats: 362 commits / 29 PRs merged, 28d. | [digest](digests/2026-12-09.md) |
 | 2026-12-08 | Wasmer 7 executor port out of draft, with draft integration PRs in the Go VM and Rust SDK; Go VM post-hardening cleanups and two JS SDK PRs merged; no releases. Stats: 367 commits / 31 PRs merged, 28d. | [digest](digests/2026-12-08.md) |
 | 2026-12-07 | No merges or releases. Draft Wasmer 7 executor port opened (mx-vm-executor-rs #106); network at epoch 2316 with the year 2 inflation value still not on API `main`. Stats: 372 commits / 31 PRs merged, 28d. | [digest](digests/2026-12-07.md) |
 | 2026-12-06 | Quiet window: no merges or releases. New mx-chain-go branch `protocol-cryptography-switch` (Adrian Dobrita, 2 commits) adds account signature scheme switching; no PR yet. Stats: 372 commits / 31 PRs merged, 28d. | [digest](digests/2026-12-06.md) |
