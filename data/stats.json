@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-10T05:09:38Z",
+  "generated_at": "2026-12-11T05:10:10Z",
   "window": {
-    "start": "2026-11-12",
-    "end": "2026-12-10",
+    "start": "2026-11-13",
+    "end": "2026-12-11",
     "days": 28
   },
   "totals": {
-    "commits": 369,
-    "prs_merged": 39,
-    "prs_opened": 154,
+    "commits": 373,
+    "prs_merged": 42,
+    "prs_opened": 157,
     "contributors": 12,
     "releases": 15,
     "repos_active": 10
@@ -23,7 +23,7 @@
       "open_issues": 8,
       "open_prs": 33,
       "default_branch": "master",
-      "commits_28d": 115,
+      "commits_28d": 114,
       "commits_7d": 32,
       "prs_merged_28d": 4,
       "contributors_28d": 4,
@@ -38,9 +38,9 @@
         0,
         0,
         0,
-        14,
-        50,
-        19,
+        33,
+        45,
+        4,
         32
       ]
     },
@@ -51,14 +51,14 @@
       "description": "\u26a1 The official implementation of the MultiversX blockchain protocol, written in golang.",
       "stars": 953,
       "open_issues": 6,
-      "open_prs": 86,
+      "open_prs": 83,
       "default_branch": "master",
-      "commits_28d": 100,
-      "commits_7d": 22,
-      "prs_merged_28d": 10,
+      "commits_28d": 101,
+      "commits_7d": 17,
+      "prs_merged_28d": 11,
       "contributors_28d": 9,
-      "last_commit_at": "2026-12-09T12:56:08Z",
-      "last_commit_message": "fixes after review",
+      "last_commit_at": "2026-12-10T10:18:33Z",
+      "last_commit_message": "Merge branch 'rc/cleanup-and-improvements' into paginate-trie-traversal-on-api",
       "weekly_commits": [
         0,
         0,
@@ -68,10 +68,10 @@
         0,
         0,
         0,
-        18,
-        50,
-        10,
-        22
+        23,
+        46,
+        15,
+        17
       ]
     },
     {
@@ -83,7 +83,7 @@
       "open_issues": 7,
       "open_prs": 40,
       "default_branch": "master",
-      "commits_28d": 45,
+      "commits_28d": 42,
       "commits_7d": 13,
       "prs_merged_28d": 5,
       "contributors_28d": 2,
@@ -98,7 +98,7 @@
         0,
         0,
         0,
-        18,
+        15,
         14,
         0,
         13
@@ -111,14 +111,14 @@
       "description": "Unified REST API facade for providing data related to the MultiversX blockchain",
       "stars": 37,
       "open_issues": 7,
-      "open_prs": 17,
+      "open_prs": 16,
       "default_branch": "main",
-      "commits_28d": 39,
-      "commits_7d": 16,
+      "commits_28d": 41,
+      "commits_7d": 20,
       "prs_merged_28d": 7,
       "contributors_28d": 1,
-      "last_commit_at": "2026-12-09T15:42:34Z",
-      "last_commit_message": "sort token accounts by stable unique fields",
+      "last_commit_at": "2026-12-10T15:53:49Z",
+      "last_commit_message": "align getSearchAfterList mock with sdk result shape",
       "weekly_commits": [
         0,
         0,
@@ -128,10 +128,10 @@
         0,
         0,
         0,
+        11,
+        0,
         10,
-        4,
-        9,
-        16
+        20
       ]
     },
     {
@@ -158,9 +158,9 @@
         0,
         0,
         0,
-        10,
-        12,
-        3,
+        11,
+        14,
+        0,
         9
       ]
     },
@@ -171,13 +171,13 @@
       "description": "The default elastic search indexer module for the mx-chain-go node written in golang",
       "stars": 12,
       "open_issues": 1,
-      "open_prs": 4,
+      "open_prs": 3,
       "default_branch": "master",
-      "commits_28d": 14,
-      "commits_7d": 4,
-      "prs_merged_28d": 0,
+      "commits_28d": 19,
+      "commits_7d": 9,
+      "prs_merged_28d": 2,
       "contributors_28d": 1,
-      "last_commit_at": "2026-12-08T08:26:14Z",
+      "last_commit_at": "2026-12-10T09:50:33Z",
       "last_commit_message": "fixes",
       "weekly_commits": [
         0,
@@ -191,7 +191,7 @@
         9,
         1,
         0,
-        4
+        9
       ]
     },
     {
@@ -204,7 +204,7 @@
       "open_prs": 1,
       "default_branch": "master",
       "commits_28d": 13,
-      "commits_7d": 9,
+      "commits_7d": 2,
       "prs_merged_28d": 3,
       "contributors_28d": 2,
       "last_commit_at": "2026-12-07T09:26:49Z",
@@ -220,8 +220,8 @@
         0,
         2,
         1,
-        1,
-        9
+        8,
+        2
       ]
     },
     {
@@ -279,8 +279,8 @@
         0,
         0,
         0,
-        1,
-        2,
+        3,
+        0,
         0
       ]
     },
@@ -440,8 +440,8 @@
       "login": "andrei-marinica",
       "avatar_url": "https://avatars.githubusercontent.com/u/26074099?v=4",
       "html_url": "https://github.com/andrei-marinica",
-      "commits_28d": 150,
-      "prs_merged_28d": 9,
+      "commits_28d": 146,
+      "prs_merged_28d": 10,
       "repos_touched": 3,
       "highlighted": false
     },
@@ -449,7 +449,7 @@
       "login": "stefangutica",
       "avatar_url": "https://avatars.githubusercontent.com/u/123564494?v=4",
       "html_url": "https://github.com/stefangutica",
-      "commits_28d": 39,
+      "commits_28d": 41,
       "prs_merged_28d": 7,
       "repos_touched": 1,
       "highlighted": false
@@ -458,8 +458,8 @@
       "login": "miiu96",
       "avatar_url": "https://avatars.githubusercontent.com/u/50499646?v=4",
       "html_url": "https://github.com/miiu96",
-      "commits_28d": 35,
-      "prs_merged_28d": 4,
+      "commits_28d": 40,
+      "prs_merged_28d": 6,
       "repos_touched": 5,
       "highlighted": false
     },
@@ -476,7 +476,7 @@
       "login": "AdoAdoAdo",
       "avatar_url": "https://avatars.githubusercontent.com/u/36338271?v=4",
       "html_url": "https://github.com/AdoAdoAdo",
-      "commits_28d": 32,
+      "commits_28d": 31,
       "prs_merged_28d": 1,
       "repos_touched": 1,
       "highlighted": false
@@ -503,7 +503,7 @@
       "login": "BeniaminDrasovean",
       "avatar_url": "https://avatars.githubusercontent.com/u/41014070?v=4",
       "html_url": "https://github.com/BeniaminDrasovean",
-      "commits_28d": 15,
+      "commits_28d": 16,
       "prs_merged_28d": 0,
       "repos_touched": 3,
       "highlighted": false
@@ -512,7 +512,7 @@
       "login": "raduchis",
       "avatar_url": "https://avatars.githubusercontent.com/u/11960408?v=4",
       "html_url": "https://github.com/raduchis",
-      "commits_28d": 12,
+      "commits_28d": 13,
       "prs_merged_28d": 0,
       "repos_touched": 2,
       "highlighted": false
@@ -528,6 +528,14 @@
     }
   ],
   "recent_releases": [
+    {
+      "repo": "mx-chain-es-indexer-go",
+      "tag": "v1.10.7",
+      "name": "v1.10.7",
+      "published_at": "2026-12-10T09:30:58Z",
+      "url": "https://github.com/multiversx/mx-chain-es-indexer-go/releases/tag/v1.10.7",
+      "is_prerelease": true
+    },
     {
       "repo": "mx-chain-mainnet-config",
       "tag": "v2.1.11.0",
@@ -639,19 +647,10 @@
       "published_at": "2026-10-21T11:47:11Z",
       "url": "https://github.com/multiversx/mx-chain-vm-go/releases/tag/v1.5.52",
       "is_prerelease": true
-    },
-    {
-      "repo": "mx-chain-es-indexer-go",
-      "tag": "v1.10.6",
-      "name": "v1.10.6",
-      "published_at": "2026-10-20T11:37:04Z",
-      "url": "https://github.com/multiversx/mx-chain-es-indexer-go/releases/tag/v1.10.6",
-      "is_prerelease": false
     }
   ],
   "daily_commits": [
-    5,
-    20,
+    17,
     5,
     2,
     18,
@@ -677,6 +676,7 @@
     3,
     25,
     21,
-    25
+    24,
+    13
   ]
 }
