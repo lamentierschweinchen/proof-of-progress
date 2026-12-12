@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11T05:10:10Z",
+  "generated_at": "2026-12-12T05:10:09Z",
   "window": {
-    "start": "2026-11-13",
-    "end": "2026-12-11",
+    "start": "2026-11-14",
+    "end": "2026-12-12",
     "days": 28
   },
   "totals": {
-    "commits": 373,
-    "prs_merged": 42,
-    "prs_opened": 157,
+    "commits": 362,
+    "prs_merged": 43,
+    "prs_opened": 162,
     "contributors": 12,
     "releases": 15,
     "repos_active": 10
@@ -24,7 +24,7 @@
       "open_prs": 33,
       "default_branch": "master",
       "commits_28d": 114,
-      "commits_7d": 32,
+      "commits_7d": 16,
       "prs_merged_28d": 4,
       "contributors_28d": 4,
       "last_commit_at": "2026-12-08T22:59:33Z",
@@ -38,10 +38,10 @@
         0,
         0,
         0,
-        33,
-        45,
-        4,
-        32
+        44,
+        36,
+        18,
+        16
       ]
     },
     {
@@ -53,7 +53,7 @@
       "open_issues": 6,
       "open_prs": 83,
       "default_branch": "master",
-      "commits_28d": 101,
+      "commits_28d": 100,
       "commits_7d": 17,
       "prs_merged_28d": 11,
       "contributors_28d": 9,
@@ -68,40 +68,10 @@
         0,
         0,
         0,
-        23,
-        46,
-        15,
+        36,
+        35,
+        12,
         17
-      ]
-    },
-    {
-      "name": "mx-sdk-rs",
-      "full_name": "multiversx/mx-sdk-rs",
-      "url": "https://github.com/multiversx/mx-sdk-rs",
-      "description": "\ud83e\udd80 MultiversX SpaceCraft framework for Rust. Contains: a smart contract framework; a complete smart contract build solution; a large collection of example smart contracts; a testing framework and debugger (including a VM model); real blockchain interaction; various other tools.",
-      "stars": 193,
-      "open_issues": 7,
-      "open_prs": 40,
-      "default_branch": "master",
-      "commits_28d": 42,
-      "commits_7d": 13,
-      "prs_merged_28d": 5,
-      "contributors_28d": 2,
-      "last_commit_at": "2026-12-09T00:11:12Z",
-      "last_commit_message": "test fix",
-      "weekly_commits": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        15,
-        14,
-        0,
-        13
       ]
     },
     {
@@ -113,12 +83,12 @@
       "open_issues": 7,
       "open_prs": 16,
       "default_branch": "main",
-      "commits_28d": 41,
-      "commits_7d": 20,
-      "prs_merged_28d": 7,
+      "commits_28d": 49,
+      "commits_7d": 29,
+      "prs_merged_28d": 8,
       "contributors_28d": 1,
-      "last_commit_at": "2026-12-10T15:53:49Z",
-      "last_commit_message": "align getSearchAfterList mock with sdk result shape",
+      "last_commit_at": "2026-12-11T09:55:05Z",
+      "last_commit_message": "Merge remote-tracking branch 'origin/development' into websocket-subscriptions-i",
       "weekly_commits": [
         0,
         0,
@@ -128,10 +98,10 @@
         0,
         0,
         0,
-        11,
-        0,
         10,
-        20
+        9,
+        1,
+        29
       ]
     },
     {
@@ -143,7 +113,7 @@
       "open_issues": 6,
       "open_prs": 11,
       "default_branch": "main",
-      "commits_28d": 34,
+      "commits_28d": 33,
       "commits_7d": 9,
       "prs_merged_28d": 7,
       "contributors_28d": 1,
@@ -158,10 +128,40 @@
         0,
         0,
         0,
-        11,
+        10,
         14,
         0,
         9
+      ]
+    },
+    {
+      "name": "mx-sdk-rs",
+      "full_name": "multiversx/mx-sdk-rs",
+      "url": "https://github.com/multiversx/mx-sdk-rs",
+      "description": "\ud83e\udd80 MultiversX SpaceCraft framework for Rust. Contains: a smart contract framework; a complete smart contract build solution; a large collection of example smart contracts; a testing framework and debugger (including a VM model); real blockchain interaction; various other tools.",
+      "stars": 193,
+      "open_issues": 7,
+      "open_prs": 40,
+      "default_branch": "master",
+      "commits_28d": 31,
+      "commits_7d": 13,
+      "prs_merged_28d": 5,
+      "contributors_28d": 2,
+      "last_commit_at": "2026-12-09T00:11:12Z",
+      "last_commit_message": "test fix",
+      "weekly_commits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        14,
+        0,
+        13
       ]
     },
     {
@@ -173,7 +173,7 @@
       "open_issues": 1,
       "open_prs": 3,
       "default_branch": "master",
-      "commits_28d": 19,
+      "commits_28d": 13,
       "commits_7d": 9,
       "prs_merged_28d": 2,
       "contributors_28d": 1,
@@ -188,7 +188,7 @@
         0,
         0,
         0,
-        9,
+        3,
         1,
         0,
         9
@@ -234,7 +234,7 @@
       "open_prs": 3,
       "default_branch": "main",
       "commits_28d": 4,
-      "commits_7d": 2,
+      "commits_7d": 0,
       "prs_merged_28d": 2,
       "contributors_28d": 1,
       "last_commit_at": "2026-12-04T08:24:05Z",
@@ -250,8 +250,8 @@
         0,
         2,
         0,
-        0,
-        2
+        2,
+        0
       ]
     },
     {
@@ -440,7 +440,7 @@
       "login": "andrei-marinica",
       "avatar_url": "https://avatars.githubusercontent.com/u/26074099?v=4",
       "html_url": "https://github.com/andrei-marinica",
-      "commits_28d": 146,
+      "commits_28d": 135,
       "prs_merged_28d": 10,
       "repos_touched": 3,
       "highlighted": false
@@ -449,8 +449,8 @@
       "login": "stefangutica",
       "avatar_url": "https://avatars.githubusercontent.com/u/123564494?v=4",
       "html_url": "https://github.com/stefangutica",
-      "commits_28d": 41,
-      "prs_merged_28d": 7,
+      "commits_28d": 49,
+      "prs_merged_28d": 8,
       "repos_touched": 1,
       "highlighted": false
     },
@@ -458,7 +458,7 @@
       "login": "miiu96",
       "avatar_url": "https://avatars.githubusercontent.com/u/50499646?v=4",
       "html_url": "https://github.com/miiu96",
-      "commits_28d": 40,
+      "commits_28d": 34,
       "prs_merged_28d": 6,
       "repos_touched": 5,
       "highlighted": false
@@ -467,7 +467,7 @@
       "login": "popenta",
       "avatar_url": "https://avatars.githubusercontent.com/u/73281061?v=4",
       "html_url": "https://github.com/popenta",
-      "commits_28d": 34,
+      "commits_28d": 33,
       "prs_merged_28d": 7,
       "repos_touched": 1,
       "highlighted": false
@@ -476,7 +476,7 @@
       "login": "AdoAdoAdo",
       "avatar_url": "https://avatars.githubusercontent.com/u/36338271?v=4",
       "html_url": "https://github.com/AdoAdoAdo",
-      "commits_28d": 31,
+      "commits_28d": 30,
       "prs_merged_28d": 1,
       "repos_touched": 1,
       "highlighted": false
@@ -650,8 +650,7 @@
     }
   ],
   "daily_commits": [
-    17,
-    5,
+    2,
     2,
     18,
     26,
@@ -677,6 +676,7 @@
     25,
     21,
     24,
-    13
+    13,
+    9
   ]
 }

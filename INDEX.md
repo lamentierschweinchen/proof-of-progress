@@ -4,6 +4,7 @@ Most recent first. One row per daily digest. TL;DR captures the headline.
 
 | Date | TL;DR | Link |
 |---|---|---|
+| 2026-12-12 | Quiet window: API service Elastic scroll replaced by SDK search-after (#1671 merged, #1672 opened); sdk-nestjs v8.1.0 (outside watchlist); no node, VM, SDK or indexer merges or releases. Stats: 362 commits / 43 PRs merged, 28d. | [digest](digests/2026-12-12.md) |
 | 2026-12-11 | Indexer v1.10.7 pre-release; node `master` sync into `rc/cleanup-and-improvements` merged; VM flag-cleanup node draft reopened as #8080; webview and guardians providers v3.3.0 (outside watchlist). Stats: 373 commits / 42 PRs merged, 28d. | [digest](digests/2026-12-11.md) |
 | 2026-12-10 | Draft node PR imports the Go VM flag-cleanup build; `master` merge into `rc/cleanup-and-improvements` opened; API NestJS 12 upgrade merged to `development`; no watchlist releases. Stats: 369 commits / 39 PRs merged, 28d. | [digest](digests/2026-12-10.md) |
 | 2026-12-09 | Wasmer 7 executor port and Go VM executor update merged into the cleanup release branches; release-candidate and flag-cleanup drafts opened for both repos; no releases. Stats: 362 commits / 29 PRs merged, 28d. | [digest](digests/2026-12-09.md) |
