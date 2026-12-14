@@ -4,6 +4,7 @@ Most recent first. One row per daily digest. TL;DR captures the headline.
 
 | Date | TL;DR | Link |
 |---|---|---|
+| 2026-12-14 | Quiet day: no org pushes, PR updates or releases since the last digest. Stats: 358 commits / 42 PRs merged, 28d. | [digest](digests/2026-12-14.md) |
 | 2026-12-13 | Quiet weekend day: no watchlist merges or releases. Outside it, Kasmer revival merged its first Rust tooling (mx-kasmer #5, into the revival branch) and a MEX emissions notebook landed (mx-sdk-py-exchange #118). Stats: 360 commits / 42 PRs merged, 28d. | [digest](digests/2026-12-13.md) |
 | 2026-12-12 | Quiet window: API service Elastic scroll replaced by SDK search-after (#1671 merged, #1672 opened); sdk-nestjs v8.1.0 (outside watchlist); no node, VM, SDK or indexer merges or releases. Stats: 362 commits / 43 PRs merged, 28d. | [digest](digests/2026-12-12.md) |
 | 2026-12-11 | Indexer v1.10.7 pre-release; node `master` sync into `rc/cleanup-and-improvements` merged; VM flag-cleanup node draft reopened as #8080; webview and guardians providers v3.3.0 (outside watchlist). Stats: 373 commits / 42 PRs merged, 28d. | [digest](digests/2026-12-11.md) |
