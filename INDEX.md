@@ -4,6 +4,7 @@ Most recent first. One row per daily digest. TL;DR captures the headline.
 
 | Date | TL;DR | Link |
 |---|---|---|
+| 2026-12-15 | Quiet watchlist day. Outside it: sdk-native-auth-client v2.1.0 released, docs NFT revamp published, new singlepass optimization branch in the wasmer fork. Stats: 340 commits / 42 PRs merged, 28d. | [digest](digests/2026-12-15.md) |
 | 2026-12-14 | Quiet day: no org pushes, PR updates or releases since the last digest. Stats: 358 commits / 42 PRs merged, 28d. | [digest](digests/2026-12-14.md) |
 | 2026-12-13 | Quiet weekend day: no watchlist merges or releases. Outside it, Kasmer revival merged its first Rust tooling (mx-kasmer #5, into the revival branch) and a MEX emissions notebook landed (mx-sdk-py-exchange #118). Stats: 360 commits / 42 PRs merged, 28d. | [digest](digests/2026-12-13.md) |
 | 2026-12-12 | Quiet window: API service Elastic scroll replaced by SDK search-after (#1671 merged, #1672 opened); sdk-nestjs v8.1.0 (outside watchlist); no node, VM, SDK or indexer merges or releases. Stats: 362 commits / 43 PRs merged, 28d. | [digest](digests/2026-12-12.md) |
