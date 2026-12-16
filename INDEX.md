@@ -4,6 +4,7 @@ Most recent first. One row per daily digest. TL;DR captures the headline.
 
 | Date | TL;DR | Link |
 |---|---|---|
+| 2026-12-16 | No watchlist releases. New draft mx-chain-go #8081 "Protocol cryptography switch"; js-core drops BLS class for noble; sdk-dapp display hardening and api-service NFT queue fix merged. Stats: 332 commits / 44 PRs merged, 28d. | [digest](digests/2026-12-16.md) |
 | 2026-12-15 | Quiet watchlist day. Outside it: sdk-native-auth-client v2.1.0 released, docs NFT revamp published, new singlepass optimization branch in the wasmer fork. Stats: 340 commits / 42 PRs merged, 28d. | [digest](digests/2026-12-15.md) |
 | 2026-12-14 | Quiet day: no org pushes, PR updates or releases since the last digest. Stats: 358 commits / 42 PRs merged, 28d. | [digest](digests/2026-12-14.md) |
 | 2026-12-13 | Quiet weekend day: no watchlist merges or releases. Outside it, Kasmer revival merged its first Rust tooling (mx-kasmer #5, into the revival branch) and a MEX emissions notebook landed (mx-sdk-py-exchange #118). Stats: 360 commits / 42 PRs merged, 28d. | [digest](digests/2026-12-13.md) |
