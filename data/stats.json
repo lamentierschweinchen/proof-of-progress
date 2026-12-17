@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16T09:26:26Z",
+  "generated_at": "2026-12-17T05:09:44Z",
   "window": {
-    "start": "2026-11-18",
-    "end": "2026-12-16",
+    "start": "2026-11-19",
+    "end": "2026-12-17",
     "days": 28
   },
   "totals": {
-    "commits": 332,
-    "prs_merged": 44,
-    "prs_opened": 145,
+    "commits": 338,
+    "prs_merged": 43,
+    "prs_opened": 143,
     "contributors": 13,
     "releases": 15,
     "repos_active": 11
@@ -23,7 +23,7 @@
       "open_issues": 8,
       "open_prs": 33,
       "default_branch": "master",
-      "commits_28d": 102,
+      "commits_28d": 101,
       "commits_7d": 0,
       "prs_merged_28d": 3,
       "contributors_28d": 4,
@@ -38,9 +38,9 @@
         0,
         0,
         0,
-        49,
+        50,
         19,
-        34,
+        32,
         0
       ]
     },
@@ -51,14 +51,14 @@
       "description": "\u26a1 The official implementation of the MultiversX blockchain protocol, written in golang.",
       "stars": 953,
       "open_issues": 6,
-      "open_prs": 84,
+      "open_prs": 85,
       "default_branch": "master",
-      "commits_28d": 86,
-      "commits_7d": 15,
+      "commits_28d": 92,
+      "commits_7d": 11,
       "prs_merged_28d": 10,
       "contributors_28d": 8,
-      "last_commit_at": "2026-12-16T09:20:22Z",
-      "last_commit_message": "fix test fixtures",
+      "last_commit_at": "2026-12-16T14:37:55Z",
+      "last_commit_message": "Merge branch 'rc/cleanup-and-improvements' into import-db-improvements",
       "weekly_commits": [
         0,
         0,
@@ -68,10 +68,10 @@
         0,
         0,
         0,
-        46,
-        9,
-        16,
-        15
+        50,
+        10,
+        21,
+        11
       ]
     },
     {
@@ -83,8 +83,8 @@
       "open_issues": 7,
       "open_prs": 16,
       "default_branch": "main",
-      "commits_28d": 48,
-      "commits_7d": 26,
+      "commits_28d": 47,
+      "commits_7d": 18,
       "prs_merged_28d": 9,
       "contributors_28d": 1,
       "last_commit_at": "2026-12-16T09:08:55Z",
@@ -98,10 +98,10 @@
         0,
         0,
         0,
-        5,
+        4,
         9,
-        8,
-        26
+        16,
+        18
       ]
     },
     {
@@ -109,16 +109,16 @@
       "full_name": "multiversx/mx-sdk-js-core",
       "url": "https://github.com/multiversx/mx-sdk-js-core",
       "description": " MultiversX SDK for interacting with the MultiversX blockchain (in general) and Smart Contracts (in particular). ",
-      "stars": 74,
+      "stars": 73,
       "open_issues": 6,
-      "open_prs": 9,
+      "open_prs": 8,
       "default_branch": "main",
-      "commits_28d": 29,
-      "commits_7d": 4,
-      "prs_merged_28d": 9,
+      "commits_28d": 31,
+      "commits_7d": 7,
+      "prs_merged_28d": 10,
       "contributors_28d": 1,
-      "last_commit_at": "2026-12-16T08:31:46Z",
-      "last_commit_message": "Merge branch 'feat/next' into bls-4-pem-fix",
+      "last_commit_at": "2026-12-16T14:29:54Z",
+      "last_commit_message": "Merge branch 'feat/next' into multisig-test",
       "weekly_commits": [
         0,
         0,
@@ -128,10 +128,10 @@
         0,
         0,
         0,
-        10,
-        6,
+        12,
+        3,
         9,
-        4
+        7
       ]
     },
     {
@@ -158,8 +158,8 @@
         0,
         0,
         0,
-        1,
-        13,
+        14,
+        0,
         13,
         0
       ]
@@ -173,12 +173,12 @@
       "open_issues": 1,
       "open_prs": 3,
       "default_branch": "master",
-      "commits_28d": 12,
-      "commits_7d": 5,
+      "commits_28d": 11,
+      "commits_7d": 6,
       "prs_merged_28d": 2,
       "contributors_28d": 1,
-      "last_commit_at": "2026-12-10T09:50:33Z",
-      "last_commit_message": "fixes",
+      "last_commit_at": "2026-12-16T10:11:09Z",
+      "last_commit_message": "cleanup",
       "weekly_commits": [
         0,
         0,
@@ -188,10 +188,10 @@
         0,
         0,
         0,
-        3,
+        1,
         0,
         4,
-        5
+        6
       ]
     },
     {
@@ -205,7 +205,7 @@
       "default_branch": "master",
       "commits_28d": 11,
       "commits_7d": 0,
-      "prs_merged_28d": 3,
+      "prs_merged_28d": 2,
       "contributors_28d": 2,
       "last_commit_at": "2026-12-07T09:26:49Z",
       "last_commit_message": "Merge pull request #290 from multiversx/action-run-observer",
@@ -219,8 +219,8 @@
         0,
         0,
         1,
-        0,
-        10,
+        1,
+        9,
         0
       ]
     },
@@ -263,12 +263,12 @@
       "open_issues": 2,
       "open_prs": 3,
       "default_branch": "master",
-      "commits_28d": 3,
-      "commits_7d": 0,
+      "commits_28d": 4,
+      "commits_7d": 1,
       "prs_merged_28d": 1,
       "contributors_28d": 2,
-      "last_commit_at": "2026-11-26T12:38:02Z",
-      "last_commit_message": "Merge branch 'master' into paginate-trie-traversal-on-api",
+      "last_commit_at": "2026-12-16T12:26:36Z",
+      "last_commit_message": "fixes after review",
       "weekly_commits": [
         0,
         0,
@@ -281,7 +281,7 @@
         1,
         2,
         0,
-        0
+        1
       ]
     },
     {
@@ -295,7 +295,7 @@
       "default_branch": "main",
       "commits_28d": 2,
       "commits_7d": 0,
-      "prs_merged_28d": 2,
+      "prs_merged_28d": 1,
       "contributors_28d": 1,
       "last_commit_at": "2026-12-04T08:24:05Z",
       "last_commit_message": "Merge pull request #238 from multiversx/update-go-mod-release-2-1-11",
@@ -440,7 +440,7 @@
       "login": "andrei-marinica",
       "avatar_url": "https://avatars.githubusercontent.com/u/26074099?v=4",
       "html_url": "https://github.com/andrei-marinica",
-      "commits_28d": 125,
+      "commits_28d": 124,
       "prs_merged_28d": 8,
       "repos_touched": 3,
       "highlighted": false
@@ -449,25 +449,7 @@
       "login": "stefangutica",
       "avatar_url": "https://avatars.githubusercontent.com/u/123564494?v=4",
       "html_url": "https://github.com/stefangutica",
-      "commits_28d": 48,
-      "prs_merged_28d": 9,
-      "repos_touched": 1,
-      "highlighted": false
-    },
-    {
-      "login": "miiu96",
-      "avatar_url": "https://avatars.githubusercontent.com/u/50499646?v=4",
-      "html_url": "https://github.com/miiu96",
-      "commits_28d": 31,
-      "prs_merged_28d": 6,
-      "repos_touched": 5,
-      "highlighted": false
-    },
-    {
-      "login": "popenta",
-      "avatar_url": "https://avatars.githubusercontent.com/u/73281061?v=4",
-      "html_url": "https://github.com/popenta",
-      "commits_28d": 29,
+      "commits_28d": 47,
       "prs_merged_28d": 9,
       "repos_touched": 1,
       "highlighted": false
@@ -476,16 +458,34 @@
       "login": "AdoAdoAdo",
       "avatar_url": "https://avatars.githubusercontent.com/u/36338271?v=4",
       "html_url": "https://github.com/AdoAdoAdo",
-      "commits_28d": 29,
+      "commits_28d": 32,
       "prs_merged_28d": 0,
       "repos_touched": 1,
+      "highlighted": false
+    },
+    {
+      "login": "popenta",
+      "avatar_url": "https://avatars.githubusercontent.com/u/73281061?v=4",
+      "html_url": "https://github.com/popenta",
+      "commits_28d": 31,
+      "prs_merged_28d": 10,
+      "repos_touched": 1,
+      "highlighted": false
+    },
+    {
+      "login": "miiu96",
+      "avatar_url": "https://avatars.githubusercontent.com/u/50499646?v=4",
+      "html_url": "https://github.com/miiu96",
+      "commits_28d": 30,
+      "prs_merged_28d": 5,
+      "repos_touched": 5,
       "highlighted": false
     },
     {
       "login": "BeniaminDrasovean",
       "avatar_url": "https://avatars.githubusercontent.com/u/41014070?v=4",
       "html_url": "https://github.com/BeniaminDrasovean",
-      "commits_28d": 15,
+      "commits_28d": 18,
       "prs_merged_28d": 0,
       "repos_touched": 3,
       "highlighted": false
@@ -495,7 +495,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/45915201?v=4",
       "html_url": "https://github.com/axenteoctavian",
       "commits_28d": 14,
-      "prs_merged_28d": 11,
+      "prs_merged_28d": 10,
       "repos_touched": 2,
       "highlighted": false
     },
@@ -503,7 +503,7 @@
       "login": "raduchis",
       "avatar_url": "https://avatars.githubusercontent.com/u/11960408?v=4",
       "html_url": "https://github.com/raduchis",
-      "commits_28d": 13,
+      "commits_28d": 14,
       "prs_merged_28d": 0,
       "repos_touched": 2,
       "highlighted": false
@@ -659,7 +659,6 @@
     }
   ],
   "daily_commits": [
-    5,
     22,
     34,
     0,
@@ -686,6 +685,7 @@
     0,
     0,
     0,
-    6
+    6,
+    18
   ]
 }
