@@ -4,6 +4,7 @@ Most recent first. One row per daily digest. TL;DR captures the headline.
 
 | Date | TL;DR | Link |
 |---|---|---|
+| 2026-12-18 | Quiet, no watchlist releases. js-core #695 multisig test fix; new draft mx-chain-go #8083 account cryptography switch config; sdk-dapp #1743 "Extra Checks" opened. Stats: 327 commits / 43 PRs merged, 28d. | [digest](digests/2026-12-18.md) |
 | 2026-12-17 | Quiet, no watchlist releases. js-core #694 tightens PEM key loading; new draft mx-chain-go #8082 LevelDB to Pebble converter. Stats: 338 commits / 43 PRs merged, 28d. | [digest](digests/2026-12-17.md) |
 | 2026-12-16 | No watchlist releases. New draft mx-chain-go #8081 "Protocol cryptography switch"; js-core drops BLS class for noble; sdk-dapp display hardening and api-service NFT queue fix merged. Stats: 332 commits / 44 PRs merged, 28d. | [digest](digests/2026-12-16.md) |
 | 2026-12-15 | Quiet watchlist day. Outside it: sdk-native-auth-client v2.1.0 released, docs NFT revamp published, new singlepass optimization branch in the wasmer fork. Stats: 340 commits / 42 PRs merged, 28d. | [digest](digests/2026-12-15.md) |
