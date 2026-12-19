@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T05:09:45Z",
+  "generated_at": "2026-12-19T09:24:12Z",
   "window": {
-    "start": "2026-11-20",
-    "end": "2026-12-18",
+    "start": "2026-11-21",
+    "end": "2026-12-19",
     "days": 28
   },
   "totals": {
-    "commits": 327,
-    "prs_merged": 43,
-    "prs_opened": 143,
+    "commits": 317,
+    "prs_merged": 44,
+    "prs_opened": 149,
     "contributors": 13,
     "releases": 15,
     "repos_active": 11
@@ -19,16 +19,16 @@
       "full_name": "multiversx/mx-chain-go",
       "url": "https://github.com/multiversx/mx-chain-go",
       "description": "\u26a1 The official implementation of the MultiversX blockchain protocol, written in golang.",
-      "stars": 953,
+      "stars": 952,
       "open_issues": 6,
-      "open_prs": 86,
+      "open_prs": 85,
       "default_branch": "master",
-      "commits_28d": 90,
-      "commits_7d": 12,
+      "commits_28d": 75,
+      "commits_7d": 16,
       "prs_merged_28d": 10,
       "contributors_28d": 8,
-      "last_commit_at": "2026-12-17T15:47:53Z",
-      "last_commit_message": "update max send multiple limit",
+      "last_commit_at": "2026-12-18T15:37:17Z",
+      "last_commit_message": "remove unused file",
       "weekly_commits": [
         0,
         0,
@@ -38,10 +38,10 @@
         0,
         0,
         0,
-        46,
-        15,
+        35,
+        7,
         17,
-        12
+        16
       ]
     },
     {
@@ -53,7 +53,7 @@
       "open_issues": 8,
       "open_prs": 33,
       "default_branch": "master",
-      "commits_28d": 81,
+      "commits_28d": 70,
       "commits_7d": 0,
       "prs_merged_28d": 3,
       "contributors_28d": 4,
@@ -68,10 +68,40 @@
         0,
         0,
         0,
-        45,
-        4,
-        32,
+        36,
+        18,
+        16,
         0
+      ]
+    },
+    {
+      "name": "mx-sdk-rs",
+      "full_name": "multiversx/mx-sdk-rs",
+      "url": "https://github.com/multiversx/mx-sdk-rs",
+      "description": "\ud83e\udd80 MultiversX SpaceCraft framework for Rust. Contains: a smart contract framework; a complete smart contract build solution; a large collection of example smart contracts; a testing framework and debugger (including a VM model); real blockchain interaction; various other tools.",
+      "stars": 193,
+      "open_issues": 7,
+      "open_prs": 40,
+      "default_branch": "master",
+      "commits_28d": 51,
+      "commits_7d": 24,
+      "prs_merged_28d": 5,
+      "contributors_28d": 2,
+      "last_commit_at": "2026-12-19T01:20:29Z",
+      "last_commit_message": "interactor - SigningError",
+      "weekly_commits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0,
+        13,
+        24
       ]
     },
     {
@@ -84,7 +114,7 @@
       "open_prs": 16,
       "default_branch": "main",
       "commits_28d": 43,
-      "commits_7d": 13,
+      "commits_7d": 4,
       "prs_merged_28d": 8,
       "contributors_28d": 1,
       "last_commit_at": "2026-12-16T09:08:55Z",
@@ -98,40 +128,10 @@
         0,
         0,
         0,
-        0,
-        10,
-        20,
-        13
-      ]
-    },
-    {
-      "name": "mx-sdk-rs",
-      "full_name": "multiversx/mx-sdk-rs",
-      "url": "https://github.com/multiversx/mx-sdk-rs",
-      "description": "\ud83e\udd80 MultiversX SpaceCraft framework for Rust. Contains: a smart contract framework; a complete smart contract build solution; a large collection of example smart contracts; a testing framework and debugger (including a VM model); real blockchain interaction; various other tools.",
-      "stars": 193,
-      "open_issues": 7,
-      "open_prs": 40,
-      "default_branch": "master",
-      "commits_28d": 39,
-      "commits_7d": 12,
-      "prs_merged_28d": 4,
-      "contributors_28d": 2,
-      "last_commit_at": "2026-12-18T00:30:27Z",
-      "last_commit_message": "sc-meta tx dispatch test",
-      "weekly_commits": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        14,
-        0,
-        13,
-        12
+        9,
+        1,
+        29,
+        4
       ]
     },
     {
@@ -141,14 +141,14 @@
       "description": " MultiversX SDK for interacting with the MultiversX blockchain (in general) and Smart Contracts (in particular). ",
       "stars": 73,
       "open_issues": 6,
-      "open_prs": 7,
+      "open_prs": 8,
       "default_branch": "main",
-      "commits_28d": 31,
-      "commits_7d": 8,
+      "commits_28d": 34,
+      "commits_7d": 11,
       "prs_merged_28d": 11,
       "contributors_28d": 1,
-      "last_commit_at": "2026-12-17T14:02:19Z",
-      "last_commit_message": "Merge pull request #695 from multiversx/multisig-test",
+      "last_commit_at": "2026-12-18T13:33:20Z",
+      "last_commit_message": "add register tx for factory and controller",
       "weekly_commits": [
         0,
         0,
@@ -161,7 +161,7 @@
         14,
         0,
         9,
-        8
+        11
       ]
     },
     {
@@ -203,12 +203,12 @@
       "open_issues": 1,
       "open_prs": 3,
       "default_branch": "master",
-      "commits_28d": 11,
-      "commits_7d": 1,
+      "commits_28d": 12,
+      "commits_7d": 2,
       "prs_merged_28d": 2,
       "contributors_28d": 1,
-      "last_commit_at": "2026-12-16T10:11:09Z",
-      "last_commit_message": "cleanup",
+      "last_commit_at": "2026-12-18T07:59:36Z",
+      "last_commit_message": "fixes after review",
       "weekly_commits": [
         0,
         0,
@@ -221,7 +221,7 @@
         1,
         0,
         9,
-        1
+        2
       ]
     },
     {
@@ -309,8 +309,8 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0
       ]
     },
@@ -440,8 +440,8 @@
       "login": "andrei-marinica",
       "avatar_url": "https://avatars.githubusercontent.com/u/26074099?v=4",
       "html_url": "https://github.com/andrei-marinica",
-      "commits_28d": 116,
-      "prs_merged_28d": 8,
+      "commits_28d": 117,
+      "prs_merged_28d": 9,
       "repos_touched": 3,
       "highlighted": false
     },
@@ -455,19 +455,10 @@
       "highlighted": false
     },
     {
-      "login": "AdoAdoAdo",
-      "avatar_url": "https://avatars.githubusercontent.com/u/36338271?v=4",
-      "html_url": "https://github.com/AdoAdoAdo",
-      "commits_28d": 35,
-      "prs_merged_28d": 0,
-      "repos_touched": 1,
-      "highlighted": false
-    },
-    {
       "login": "popenta",
       "avatar_url": "https://avatars.githubusercontent.com/u/73281061?v=4",
       "html_url": "https://github.com/popenta",
-      "commits_28d": 31,
+      "commits_28d": 34,
       "prs_merged_28d": 11,
       "repos_touched": 1,
       "highlighted": false
@@ -476,9 +467,18 @@
       "login": "miiu96",
       "avatar_url": "https://avatars.githubusercontent.com/u/50499646?v=4",
       "html_url": "https://github.com/miiu96",
-      "commits_28d": 29,
+      "commits_28d": 25,
       "prs_merged_28d": 5,
       "repos_touched": 5,
+      "highlighted": false
+    },
+    {
+      "login": "AdoAdoAdo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/36338271?v=4",
+      "html_url": "https://github.com/AdoAdoAdo",
+      "commits_28d": 25,
+      "prs_merged_28d": 0,
+      "repos_touched": 1,
       "highlighted": false
     },
     {
@@ -659,7 +659,6 @@
     }
   ],
   "daily_commits": [
-    25,
     0,
     0,
     16,
@@ -672,7 +671,7 @@
     0,
     0,
     8,
-    14,
+    9,
     19,
     0,
     3,
@@ -686,6 +685,7 @@
     0,
     6,
     18,
-    19
+    19,
+    20
   ]
 }
