@@ -4,6 +4,8 @@ Most recent first. One row per daily digest. TL;DR captures the headline.
 
 | Date | TL;DR | Link |
 |---|---|---|
+| 2026-12-23 | Quiet, no merges or releases. New mx-chain-go #8085 applies shared hash-array request checks to TrieNodeResolver; #8084 Go 1.27 still open. Stats: 260 commits / 41 PRs merged, 28d. | [digest](digests/2026-12-23.md) |
+| 2026-12-22 | Quiet, no merges or releases on the watchlist. New mx-chain-go #8084 bumps Go 1.26 to 1.27 (CI, go.mod, lint). Stats: 298 commits / 44 PRs merged, 28d. | [digest](digests/2026-12-22.md) |
 | 2026-12-19 | No watchlist releases. sdk-rs #2443 interactor dispatch/error refactor merged into rc/v0.67, follow-up draft #2451; js-core #700 drops scryptsy. Stats: 317 commits / 44 PRs merged, 28d. | [digest](digests/2026-12-19.md) |
 | 2026-12-18 | Quiet, no watchlist releases. js-core #695 multisig test fix; new draft mx-chain-go #8083 account cryptography switch config; sdk-dapp #1743 "Extra Checks" opened. Stats: 327 commits / 43 PRs merged, 28d. | [digest](digests/2026-12-18.md) |
 | 2026-12-17 | Quiet, no watchlist releases. js-core #694 tightens PEM key loading; new draft mx-chain-go #8082 LevelDB to Pebble converter. Stats: 338 commits / 43 PRs merged, 28d. | [digest](digests/2026-12-17.md) |
