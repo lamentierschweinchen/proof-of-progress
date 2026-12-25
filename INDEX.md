@@ -4,6 +4,7 @@ Most recent first. One row per daily digest. TL;DR captures the headline.
 
 | Date | TL;DR | Link |
 |---|---|---|
+| 2026-12-25 | Quiet, no merges, commits or releases across the watchlist. Stats: 214 commits / 35 PRs merged, 28d. | [digest](digests/2026-12-25.md) |
 | 2026-12-24 | Quiet, no merges or releases. Only signal: WIP commit "preps for quntum transition" on js-core branch `wallet-signing-adapters` (no PR). Stats: 236 commits / 37 PRs merged, 28d. | [digest](digests/2026-12-24.md) |
 | 2026-12-23 | Quiet, no merges or releases. New mx-chain-go #8085 applies shared hash-array request checks to TrieNodeResolver; #8084 Go 1.27 still open. Stats: 260 commits / 41 PRs merged, 28d. | [digest](digests/2026-12-23.md) |
 | 2026-12-22 | Quiet, no merges or releases on the watchlist. New mx-chain-go #8084 bumps Go 1.26 to 1.27 (CI, go.mod, lint). Stats: 298 commits / 44 PRs merged, 28d. | [digest](digests/2026-12-22.md) |

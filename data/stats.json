@@ -1,60 +1,30 @@
 {
-  "generated_at": "2026-12-24T05:10:17Z",
+  "generated_at": "2026-12-25T05:09:17Z",
   "window": {
-    "start": "2026-11-26",
-    "end": "2026-12-24",
+    "start": "2026-11-27",
+    "end": "2026-12-25",
     "days": 28
   },
   "totals": {
-    "commits": 236,
-    "prs_merged": 37,
-    "prs_opened": 139,
+    "commits": 214,
+    "prs_merged": 35,
+    "prs_opened": 143,
     "contributors": 11,
     "releases": 15,
     "repos_active": 10
   },
   "repos": [
     {
-      "name": "mx-chain-vm-go",
-      "full_name": "multiversx/mx-chain-vm-go",
-      "url": "https://github.com/multiversx/mx-chain-vm-go",
-      "description": "The Virtual Machine for executing WASM Smart Contracts on the MultiversX blockchain. Based on Wasmer, but in principle also supports any other executing engine.",
-      "stars": 90,
-      "open_issues": 8,
-      "open_prs": 33,
-      "default_branch": "master",
-      "commits_28d": 51,
-      "commits_7d": 0,
-      "prs_merged_28d": 3,
-      "contributors_28d": 3,
-      "last_commit_at": "2026-12-08T22:59:33Z",
-      "last_commit_message": "docs",
-      "weekly_commits": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        19,
-        32,
-        0,
-        0
-      ]
-    },
-    {
       "name": "mx-chain-go",
       "full_name": "multiversx/mx-chain-go",
       "url": "https://github.com/multiversx/mx-chain-go",
       "description": "\u26a1 The official implementation of the MultiversX blockchain protocol, written in golang.",
       "stars": 952,
-      "open_issues": 6,
+      "open_issues": 7,
       "open_prs": 87,
       "default_branch": "master",
-      "commits_28d": 47,
-      "commits_7d": 10,
+      "commits_28d": 45,
+      "commits_7d": 6,
       "prs_merged_28d": 10,
       "contributors_28d": 8,
       "last_commit_at": "2026-12-22T08:26:58Z",
@@ -69,9 +39,9 @@
         0,
         0,
         10,
-        16,
-        11,
-        10
+        17,
+        12,
+        6
       ]
     },
     {
@@ -98,9 +68,9 @@
         0,
         0,
         0,
-        9,
-        16,
-        18,
+        10,
+        20,
+        13,
         0
       ]
     },
@@ -114,7 +84,7 @@
       "open_prs": 40,
       "default_branch": "master",
       "commits_28d": 38,
-      "commits_7d": 25,
+      "commits_7d": 13,
       "prs_merged_28d": 2,
       "contributors_28d": 1,
       "last_commit_at": "2026-12-21T14:31:05Z",
@@ -130,8 +100,38 @@
         0,
         0,
         13,
+        12,
+        13
+      ]
+    },
+    {
+      "name": "mx-chain-vm-go",
+      "full_name": "multiversx/mx-chain-vm-go",
+      "url": "https://github.com/multiversx/mx-chain-vm-go",
+      "description": "The Virtual Machine for executing WASM Smart Contracts on the MultiversX blockchain. Based on Wasmer, but in principle also supports any other executing engine.",
+      "stars": 90,
+      "open_issues": 8,
+      "open_prs": 33,
+      "default_branch": "master",
+      "commits_28d": 36,
+      "commits_7d": 0,
+      "prs_merged_28d": 3,
+      "contributors_28d": 3,
+      "last_commit_at": "2026-12-08T22:59:33Z",
+      "last_commit_message": "docs",
+      "weekly_commits": [
         0,
-        25
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        32,
+        0,
+        0
       ]
     },
     {
@@ -143,9 +143,9 @@
       "open_issues": 6,
       "open_prs": 8,
       "default_branch": "main",
-      "commits_28d": 24,
-      "commits_7d": 5,
-      "prs_merged_28d": 7,
+      "commits_28d": 21,
+      "commits_7d": 4,
+      "prs_merged_28d": 6,
       "contributors_28d": 1,
       "last_commit_at": "2026-12-23T15:45:16Z",
       "last_commit_message": "wip: preps for quntum transition",
@@ -158,10 +158,10 @@
         0,
         0,
         0,
-        3,
+        0,
         9,
-        7,
-        5
+        8,
+        4
       ]
     },
     {
@@ -189,8 +189,8 @@
         0,
         0,
         0,
-        4,
-        6,
+        9,
+        1,
         2
       ]
     },
@@ -218,8 +218,8 @@
         0,
         0,
         0,
-        1,
-        9,
+        8,
+        2,
         0,
         0
       ]
@@ -234,7 +234,7 @@
       "open_prs": 1,
       "default_branch": "main",
       "commits_28d": 6,
-      "commits_7d": 3,
+      "commits_7d": 0,
       "prs_merged_28d": 1,
       "contributors_28d": 1,
       "last_commit_at": "2026-12-17T11:50:02Z",
@@ -250,37 +250,7 @@
         0,
         0,
         0,
-        3,
-        3
-      ]
-    },
-    {
-      "name": "mx-chain-proxy-go",
-      "full_name": "multiversx/mx-chain-proxy-go",
-      "url": "https://github.com/multiversx/mx-chain-proxy-go",
-      "description": "\ud83d\udc19 MultiversX Proxy: The official implementation of the web proxy for the MultiversX blockchain. An intermediary that abstracts away the complexity of sharding, through a friendly HTTP API.",
-      "stars": 60,
-      "open_issues": 2,
-      "open_prs": 3,
-      "default_branch": "master",
-      "commits_28d": 3,
-      "commits_7d": 0,
-      "prs_merged_28d": 1,
-      "contributors_28d": 2,
-      "last_commit_at": "2026-12-16T12:26:36Z",
-      "last_commit_message": "fixes after review",
-      "weekly_commits": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        1,
+        6,
         0
       ]
     },
@@ -311,6 +281,36 @@
         0,
         2,
         0,
+        0
+      ]
+    },
+    {
+      "name": "mx-chain-proxy-go",
+      "full_name": "multiversx/mx-chain-proxy-go",
+      "url": "https://github.com/multiversx/mx-chain-proxy-go",
+      "description": "\ud83d\udc19 MultiversX Proxy: The official implementation of the web proxy for the MultiversX blockchain. An intermediary that abstracts away the complexity of sharding, through a friendly HTTP API.",
+      "stars": 60,
+      "open_issues": 2,
+      "open_prs": 3,
+      "default_branch": "master",
+      "commits_28d": 1,
+      "commits_7d": 0,
+      "prs_merged_28d": 0,
+      "contributors_28d": 1,
+      "last_commit_at": "2026-12-16T12:26:36Z",
+      "last_commit_message": "fixes after review",
+      "weekly_commits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
         0
       ]
     },
@@ -440,7 +440,7 @@
       "login": "andrei-marinica",
       "avatar_url": "https://avatars.githubusercontent.com/u/26074099?v=4",
       "html_url": "https://github.com/andrei-marinica",
-      "commits_28d": 88,
+      "commits_28d": 73,
       "prs_merged_28d": 6,
       "repos_touched": 3,
       "highlighted": false
@@ -458,17 +458,17 @@
       "login": "miiu96",
       "avatar_url": "https://avatars.githubusercontent.com/u/50499646?v=4",
       "html_url": "https://github.com/miiu96",
-      "commits_28d": 26,
-      "prs_merged_28d": 5,
-      "repos_touched": 5,
+      "commits_28d": 24,
+      "prs_merged_28d": 4,
+      "repos_touched": 4,
       "highlighted": false
     },
     {
       "login": "popenta",
       "avatar_url": "https://avatars.githubusercontent.com/u/73281061?v=4",
       "html_url": "https://github.com/popenta",
-      "commits_28d": 24,
-      "prs_merged_28d": 7,
+      "commits_28d": 21,
+      "prs_merged_28d": 6,
       "repos_touched": 1,
       "highlighted": false
     },
@@ -494,7 +494,7 @@
       "login": "BeniaminDrasovean",
       "avatar_url": "https://avatars.githubusercontent.com/u/41014070?v=4",
       "html_url": "https://github.com/BeniaminDrasovean",
-      "commits_28d": 10,
+      "commits_28d": 8,
       "prs_merged_28d": 0,
       "repos_touched": 3,
       "highlighted": false
@@ -651,7 +651,6 @@
   ],
   "daily_commits": [
     14,
-    22,
     0,
     0,
     0,
@@ -677,6 +676,7 @@
     0,
     2,
     2,
-    1
+    1,
+    0
   ]
 }
